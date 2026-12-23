@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:51:02.977Z",
+  "generated_at": "2026-12-23T17:48:10.860Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -156,6 +156,19 @@
       "last_pushed_at": "2026-12-20T17:51:02.089Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:merge-common-pair": {
+      "kind": "intuition",
+      "id": "merge-common-pair",
+      "title": "Merge the most common pair",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/merge-common-pair",
+      "path": "intuition/merge-common-pair-merge-the-most-common-pair",
+      "first_solved_at": "2026-12-23T17:48:11.883Z",
+      "last_pushed_at": "2026-12-23T17:48:11.883Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
